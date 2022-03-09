@@ -2,11 +2,7 @@
 
 Add ip/host mappings to `/etc/hosts` if no DNS
 
-ip-172-31-21-165.us-west-2.compute.internal
-
-
-Note: For AWS use internal hostname and ip address
-
+Note: For AWS use internal hostname and ip address, for example ip-172-31-21-165.us-west-2.compute.internal
 
 Generate key and pubkey
 ```
@@ -61,5 +57,3 @@ ssh -i /mnt/data/projects/qa_gluu_org.pem -L 5000:localhost:5000 ubuntu@<ip_of_c
 ```
 
 Browse http://localhost:5000
-
-Note: Do not use sticky nginx. It is not working properly.
