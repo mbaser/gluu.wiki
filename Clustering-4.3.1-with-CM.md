@@ -37,13 +37,6 @@ pip3 install https://github.com/GluuFederation/redislite/archive/master.zip
 pip3 install https://github.com/GluuFederation/cluster-mgr/archive/4.3.zip
 ```
 
-Add Key Generator
-
-```
-mkdir -p /root/.clustermgr4/javalibs
-wget https://maven.gluu.org/maven/org/gluu/oxauth-client/4.3.1.Final/oxauth-client-4.3.1.Final-jar-with-dependencies.jar  -O /root/.clustermgr4/javalibs/keygen.jar
-```
-
 start CM
 
 ```
