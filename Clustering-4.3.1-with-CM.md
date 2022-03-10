@@ -2,7 +2,7 @@
 
 Add ip/host mappings to `/etc/hosts` if no DNS
 
-Note: For AWS use internal hostname and ip address, for example ip-172-31-21-165.us-west-2.compute.internal
+Note: For AWS use internal hostname and ip address for nodes, e.g., example ip-172-31-21-165.us-west-2.compute.internal
 
 Generate key and pubkey
 ```
