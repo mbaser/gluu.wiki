@@ -30,10 +30,9 @@ ssh root@<ngingx_hostname>
 
 Install dependencies and CM
 ```
-apt install -y python3-pip python3-dev libssl-dev libffi-dev
+apt install -y python3-pip python3-dev libssl-dev libffi-dev git
 apt install -y openjdk-11-jre-headless
 apt install -y build-essential
-pip3 install https://github.com/GluuFederation/redislite/archive/master.zip
 pip3 install https://github.com/GluuFederation/cluster-mgr/archive/4.3.zip
 ```
 
